@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# ESP-IDF
+code/firmware/**/build/
+code/firmware/**/sdkconfig.old
+code/firmware/**/managed_components/
+
+# Inventor: временные и резервные копии
+OldVersions/
+*.lck
+
+# Видео в Git не храним (СВП, раздел 3)
+*.mov
+*.MOV
+*.mp4
+*.MP4
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
