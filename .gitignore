@@ -11,17 +11,19 @@ code/firmware/**/build/
 code/firmware/**/sdkconfig.old
 code/firmware/**/managed_components/
 
-# Inventor: временные и резервные копии
+# Inventor: temp files and backups
 OldVersions/
 *.lck
 
-# Видео в Git не храним (СВП, раздел 3)
+# Video is not stored in Git (see SVP standard, section 10)
 *.mov
 *.MOV
 *.mp4
 *.MP4
+*.mkv
+*.avi
 
-# ОС
+# OS
 .DS_Store
 Thumbs.db
 desktop.ini
