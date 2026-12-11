@@ -1,7 +1,8 @@
-# Тяжелые бинарные файлы CAD - через Git LFS (СВП, раздел 3)
+# Heavy CAD binaries via Git LFS (SVP, section 3)
 *.ipt filter=lfs diff=lfs merge=lfs -text
 *.iam filter=lfs diff=lfs merge=lfs -text
 *.idw filter=lfs diff=lfs merge=lfs -text
+*.f3d filter=lfs diff=lfs merge=lfs -text
 *.stl filter=lfs diff=lfs merge=lfs -text
 *.step filter=lfs diff=lfs merge=lfs -text
 *.stp filter=lfs diff=lfs merge=lfs -text
