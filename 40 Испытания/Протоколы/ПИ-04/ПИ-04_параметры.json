@@ -1,0 +1,26 @@
+{
+  "experiment": "ПИ-04",
+  "date": "2026-12-23",
+  "pitch_mm": 49.59,
+  "stations_base_mm": "",
+  "stations_height_mm": "",
+  "plate_distance_mm": "",
+  "notes": "",
+  "settle_s": 1.0,
+  "record_s": 5.0,
+  "repeat_mode": false,
+  "noise_check": {
+    "rms": 0.3701032751330032,
+    "p95": 0.6179184702641798,
+    "max": 1.0196496135494713,
+    "sx": 0.22703457419166692,
+    "sy": 0.2567951956661977,
+    "sz": 0.14112886692453358,
+    "bad": 0
+  },
+  "tracker": "LHR-CD411BEC",
+  "stations": [
+    "LHB-6F21E07A",
+    "LHB-C41B3E17"
+  ]
+}
