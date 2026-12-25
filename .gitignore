@@ -27,3 +27,10 @@ OldVersions/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Kicad
+*-backups/
+*.kicad_prl
+fp-info-cache
+~*.lck
+
