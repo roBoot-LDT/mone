@@ -33,5 +33,10 @@ desktop.ini
 *.kicad_prl
 fp-info-cache
 ~*.lck
-
 .history/
+
+# Personal files with a handwritten signature (never commit)
+*Подпись*
+*подпись*
+Справка на антиплагиат*.docx
+Антиплагиат_*.pdf
